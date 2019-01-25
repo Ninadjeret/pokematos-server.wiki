@@ -1,5 +1,5 @@
 # Announces
-## GET /announces
+### GET /announces
 
 # Cities
-## GET /cities
+### GET /cities
